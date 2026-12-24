@@ -1,0 +1,6 @@
+{
+  "name": "VOLUME POWER PRO",
+  "description": "Native Android Kotlin & Jetpack Compose utility project and interactive hardware button simulator for operating your screen without a working power button.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
